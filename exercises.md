@@ -14,14 +14,36 @@ No math required — explain conceptually:
 - Why is cosine similarity preferred over Euclidean distance for text embeddings?
 
 > **Ghi kết quả vào:** Report — Section 1 (Warm-up)
-
+- Câu 1:High cosine similarity nghĩa là gì?
+    - Vector của chúng gần cùng hướng
+    - Nội dung ngữ nghĩa giống nhau hoặc liên quan mạnh
+- Câu 2: Ví dụ
+    - Ví dụ high similarity: 
+        Sentence A: "The car is very fast
+        Sentence B: "This vehicle moves at high speed
+    - Ví dụ low similarity:
+        Sentence A: "Machine learning is a subset of AI"
+        Sentence B: "AI includes machine learning techniques"
+- Câu 3: . Vì sao cosine similarity tốt hơn Euclidean distance?
+    - ĐO GÓC giữa 2 vector
+    - Không quan tâm độ dài vector
 ---
 
 ### Exercise 1.2 — Chunking Math
 
 - A document is 10,000 characters. You chunk it with `chunk_size=500`, `overlap=50`. How many chunks do you expect?
+    => num_chunks = ceil((doc_length - overlap) / (chunk_size - overlap))
+           = ceil((10000 - 50) / 450)
+           = ceil(9950 / 450)
+           ≈ ceil(22.11)
+           = 23
 - Formula: `num_chunks = ceil((doc_length - overlap) / (chunk_size - overlap))`
 - If overlap is increased to 100, how does this change the chunk count? Why would you want more overlap?
+    =>num_chunks = ceil((10000 - 100) / 400)
+           = ceil(9900 / 400)
+           = ceil(24.75)
+           = 25
+    => overlap ↑ → step ↓ → nhảy ngắn hơn → nhiều chunk hơn
 
 > **Ghi kết quả vào:** Report — Section 1 (Warm-up)
 

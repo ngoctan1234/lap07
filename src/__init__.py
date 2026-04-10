@@ -1,9 +1,12 @@
 from .agent import KnowledgeBaseAgent
 from .chunking import (
     ChunkingStrategyComparator,
+    ContextAwareSectionChunker,
     FixedSizeChunker,
     RecursiveChunker,
+    SectionChunker,
     SentenceChunker,
+    HybridChunker,
     compute_similarity,
 )
 from .embeddings import (
@@ -20,8 +23,11 @@ from .store import EmbeddingStore
 
 __all__ = [
     "Document",
+    "ContextAwareSectionChunker",
     "FixedSizeChunker",
+    "SectionChunker",
     "SentenceChunker",
+    "HybridChunker",
     "RecursiveChunker",
     "ChunkingStrategyComparator",
     "compute_similarity",
